@@ -1,0 +1,68 @@
+// Vídeos y pódcast elegidos uno a uno. Todos comprobados el 26-12-2026: existen y se pueden ver dentro de la app.
+// caza: qué hay que buscar mientras lo ves. dudas: "pregunta | respuesta", solo en los que se leyó la transcripción.
+
+const V = (id, lang, unidad, min, canal, titulo, por, caza, dudas = []) => ({ id, lang, unidad, min, canal, titulo, por, caza, dudas });
+
+export const videos = [
+V("tCd_4uCD5eo", "fr", "fr1", 7, "Easy French", "Presentarte, con gente de la calle", "Habla lento y luego salen franceses de verdad contestando lo mismo.", "Tres maneras de preguntar lo mismo: nombre, edad, trabajo.",
+  ["¿Cómo se dice la edad, y qué error avisa que no hagas? | J'ai + número + ans. No «je suis 30 ans».", "Para decir tu nombre, ¿cuál es la forma más de amigos? | Moi, c'est…", "¿Cuándo va «en» y cuándo «au» delante de un país? | En con los femeninos (acaban en e); au con los masculinos."]),
+V("KhlaEA4W5CY", "fr", "fr2", 9, "Easy French", "Hablar de la familia", "Las preguntas que te va a hacer cualquier francés, dichas de tú y de usted.", "Cómo cambia la misma pregunta con tu y con vous.",
+  ["¿Cuántos años mayor es el hermano de Judith? | Seis.", "¿Cada cuánto ve la otra a sus padres, que viven en Toulouse? | Una vez al mes.", "¿Qué dos personas distintas puede ser un beau-père? | El padre de tu pareja, o el nuevo marido de tu madre."]),
+V("LtKjqKZkB3o", "fr", "fr3", 6, "Simply French Podcast", "Rutina de mañana y de noche", "Dos personas opuestas: él ordenado, ella un desastre. Corto y repetitivo a propósito.", "Los verbos con «se»: me réveiller, me préparer, me relaxer.",
+  ["¿A qué hora se despierta Victor? | A las siete.", "¿Qué desayuna Amélie? | Nada: café y el móvil.", "¿Qué pacto le propone él para antes de dormir? | Los últimos quince minutos, una página de un libro en vez del móvil."]),
+V("40IAXVvjSDA", "fr", "fr4", 15, "Easy French", "Un desayuno muy francés", "Ves lo que nombran: comida, cubiertos, gestos. Es la mejor manera de coger du, de la y des.", "Todos los «du», «de la» y «des» que oigas en dos minutos.",
+  ["¿Qué elige Hélène primero? | Un croissant.", "¿De qué fruta es la mermelada casera? | De mora (mûre).", "¿Cuánto hay que dejar el café en la cafetera? | Tres o cuatro minutos."]),
+V("VidF6hKAiZo", "fr", "fr5", 6, "Easy French", "Hacer planes", "Conversaciones reales de quedar: justo lo que harás por mensaje.", "Cómo dicen que no pueden, sin sonar bordes.",
+  ["¿Por qué no puede grabar el viernes? | Va a una boda en Normandía.", "¿Qué día de la semana siguiente no está libre? | El miércoles.", "¿Qué tres tiempos valen para hablar del futuro? | Presente, futur proche y futur simple."]),
+V("_9hbPW7tbLU", "fr", "fr6", 7, "Easy French", "Un tren de París a Bruselas", "Vocabulario de estación mientras lo ves pasar.", "Palabras de tren: voie, quai, voiture, place, prise.",
+  ["¿De qué estación sale el tren? | De la Gare du Nord.", "¿Con cuánta antelación anuncian la vía? | Unos veinte minutos.", "¿Cuánto cuesta un espresso en el tren? | 2,80 €."]),
+V("FdIiZ-NT-3g", "fr", "fr7", 5, "Ligue Nationale de Handball", "Jugadores de la liga, sin guion", "Francés de vestuario: rápido y difícil. No busques entenderlo todo, busca palabras de balonmano.", "Cinco palabras de deporte que reconozcas."),
+V("UsW1bR2oWj4", "fr", "fr8", 6, "Easy French", "Hablar del tiempo", "Cada frase en positivo y en negativo, seguidas. Perfecto para repetir encima.", "La diferencia entre «il fait» y «il y a».",
+  ["¿Qué tiempo hace en casa de Marina? | Mucho sol, sin nubes, pero algo de frío por el viento.", "¿Cómo se dice «hablar por hablar» en francés? | Parler de la pluie et du beau temps."]),
+V("unmu4yKfBg0", "fr", "fr9", 8, "Easy French", "¿Qué hacéis el fin de semana?", "Calle de París, velocidad normal. El primer salto a francés sin red.", "Los verbos que repiten todos: se balader, voir, profiter.",
+  ["El primer hombre, ¿con quién pasa el finde? | Con sus hijos y su familia.", "¿Dónde suelen ir con los amigos? | Sobre todo a bares y restaurantes."]),
+V("MHoDEP-rF4c", "fr", "fr10", 28, "innerFrench", "Aprender francés de manera natural", "El pódcast de referencia para salir del nivel bajo: claro, sin prisa y con ideas de adulto.", "Dos ideas suyas que te sirvan a ti."),
+V("UnmpNKJUY2M", "fr", "fr11", 10, "Français avec Nelly", "Mis vacaciones, contadas", "Una profesora cuenta su verano: pasado del principio al final.", "Tres imperfectos (decorado) y tres passé composé (lo que pasó).",
+  ["¿Adónde fue la primera semana de agosto? | A la costa atlántica.", "¿A cuántos grados estaba el agua? | A dieciocho."]),
+V("kHVtxkXSYik", "fr", "fr12", 7, "Easy French", "Un paseo por Burdeos", "La ciudad de esta unidad, a pie.", "Tres sitios y qué se puede hacer en cada uno."),
+V("UXMB6Ms_2Uw", "fr", "fr13", 9, "Easy French", "La casa por dentro", "Habitación por habitación, señalando.", "Cinco objetos que no sabías nombrar."),
+V("HAykXWyXh1U", "fr", "fr14", 17, "French School TV", "45 expresiones para el oral B1", "Tu caja de herramientas para opinar. Elige siete, no cuarenta y cinco.", "Las siete que tú dirías de verdad."),
+V("ZaVnjq0Waec", "fr", "fr15", 9, "Blow Up, ARTE", "Denis Villeneuve, montado", "Ensayo visual de ARTE: cine contado con cine.", "Cómo describe la luz y el ritmo."),
+V("OPITgTrXqWg", "fr", "fr15", 35, "Konbini", "Villeneuve en el Vidéo Club", "Habla de las películas que le hicieron director. Es de Quebec: el acento es distinto, y eso también entrena.", "Una película que recomiende y su motivo."),
+V("kisVN1m41I8", "fr", "fr16", 14, "Simply French Podcast", "Shadowing B1", "Está hecho para hablar encima. En el paseo, con cascos.", "Calca la melodía, no las letras."),
+V("nvlmO9kasBc", "fr", "fr17", 6, "Français avec Pierre", "Comprensión oral tipo B1", "Un ejercicio de examen, resuelto.", "Contesta antes de que lo corrija."),
+V("0uOO8x5tpnw", "fr", "fr18", 12, "HugoDécrypte", "Las noticias en doce minutos", "Lo que ve la gente de tu edad en Francia para enterarse. Rápido: ponlo a 0,85.", "Una noticia que puedas contar en tres frases."),
+V("C1yMET-z0Jc", "fr", "fr19", 16, "French School TV", "Escribir en B1, con un ejemplo", "Desmonta una redacción de examen párrafo a párrafo.", "El esqueleto: qué hace cada párrafo."),
+V("U42tVpP8Kw8", "fr", "fr20", 18, "French School TV", "Un oral B1 completo", "Es del DELF, no de la EOI, pero las tareas se parecen mucho.", "Dónde se atasca y cómo sale."),
+
+V("hKj1VVlq8Yk", "en", "en1", 20, "Eat Sleep Dream English", "21 frases que suenan a británico", "Para repetir encima. Elige una voz y quédate con ella.", "Las cinco que te pegan a ti."),
+V("5MwX0XffBrY", "en", "en2", 18, "Eat Sleep Dream English", "Sobrevivir en el Reino Unido", "Lo que se dice en la calle y no sale en las series americanas.", "Tres que no conocías."),
+V("EaXYas58_kc", "en", "en2", 8, "Dr Geoff Lindsey", "Por qué no suenas nativo", "Fonetista británico. En ocho minutos explica lo que más te separa de sonar de allí.", "Cómo dice «can», «to», «at» y «and».",
+  ["¿Cuál es la vocal más común del inglés? | La schwa, /ə/.", "¿Las formas débiles son jerga o descuido? | No: son lo normal, también en un discurso.", "¿Cuándo se dicen fuertes esas palabras? | Al insistir y cuando van al final."]),
+V("NE20GvDohSc", "en", "en3", 22, "Kermode and Mayo's Take", "Kermode critica The Odyssey", "El crítico de cine más conocido del Reino Unido. Argumenta, matiza y remata: es un oral de C1.", "Cómo dice que algo falla sin decir que es malo."),
+V("PW3tLBp4L6Q", "en", "en3", 45, "BFI", "Nolan repasa su carrera", "Director británico, vocabulario de cine y acento del sur.", "Tres palabras de oficio."),
+V("qfCsiF80TX0", "en", "en4", 10, "Dr Geoff Lindsey", "La Pantera Rosa explica el ritmo", "El ritmo inglés, con música. Después de esto no vuelves a decir «tu du».", "El truco de «today» y «to do».",
+  ["¿Qué palabras llevan el golpe? | Las que tienen contenido; las de enlace se aplastan.", "¿«To do» suena casi igual que…? | «Today» sin la última vocal: t'do. El «to» es un prefijo."]),
+V("iG9CE55wbtY", "en", "en5", 20, "TED", "¿Matan los colegios la creatividad?", "Ken Robinson, de Liverpool: humor británico y una idea que te toca.", "Cómo cuenta una anécdota para probar una idea.",
+  ["¿Qué dice que es tan importante como leer y escribir? | La creatividad.", "¿Qué era en realidad la niña que no paraba quieta, Gillian Lynne? | Bailarina: acabó coreografiando Cats."]),
+V("WfVTpv4OpA8", "en", "en6", 12, "SMASH English", "La estructura de un essay C1", "Es de Cambridge, pero el esqueleto vale para la EOI.", "Qué hace cada párrafo."),
+V("XbIxcqOCiio", "en", "en7", 15, "English with Cambridge", "Un oral C1 de verdad", "Dos candidatos examinándose. Ponles tú la nota.", "Cómo se dan la palabra uno a otro."),
+V("NE3uOVVjB98", "en", "en8", 46, "Taskmaster", "Taskmaster, un episodio", "Comedia británica: ironía, quejas y acentos distintos. Media hora ya cuenta.", "Una broma que solo funcione en inglés."),
+V("AYLo2GJ3Mog", "en", "en9", 9, "ETJ English", "Encadenar palabras", "La r que aparece donde no está escrita.", "Tres enlaces que tú no haces."),
+V("94sfQBuDa-w", "en", "en10", 11, "ETJ English", "La t que se corta", "Cuándo sí y cuándo no, para no pasarte.", "La regla de antes de consonante."),
+V("Y681hXWwhQY", "en", "en11", 6, "BBC Learning English", "Las ventajas de no hacer nada", "Seis minutos, seis palabras, y un tema para llevarte la contraria.", "Las seis palabras del día.",
+  ["¿Cuántas horas al día puede dormir un león? | Hasta veinte.", "¿Qué parte del hormiguero está parada? | Más o menos la mitad.", "¿Qué significa industrious? | Trabajador, que no para."]),
+V("irfNCJNLo74", "en", "en12", 7, "To The Point English with Ben", "Una estructura de C1, al grano", "Una sola cosa, bien explicada.", "Haz dos frases tuyas con ella."),
+V("2WR5m-8Rsis", "en", "en13", 65, "The Rest Is History", "Cuento de Navidad y cómo nació la Navidad", "Dos historiadores británicos conversando. De los mejores para andar.", "Quince minutos valen. Quédate con una idea."),
+V("Od1GN1QV0tA", "en", "en14", 15, "Edu Castilla-La Mancha", "El oral C1 oficial de la EOI", "El modelo publicado por quien te examina.", "Cuánto habla cada uno y cómo arranca."),
+];
+
+// Sitios que se renuevan solos: para cuando se acabe lo de arriba.
+export const fuentes = [
+  { lang: "fr", nombre: "Journal en français facile", de: "RFI", que: "Las noticias en diez minutos, con palabras sencillas. Todos los días.", url: "https://francaisfacile.rfi.fr/fr/podcasts/journal-en-fran%C3%A7ais-facile/", desde: "A2" },
+  { lang: "fr", nombre: "innerFrench", de: "Hugo Cotton", que: "Pódcast con ideas de verdad y francés claro.", url: "https://innerfrench.com/podcast/", desde: "A2" },
+  { lang: "fr", nombre: "Easy French", de: "YouTube", que: "Gente de la calle con subtítulos.", url: "https://www.youtube.com/@EasyFrench/videos", desde: "A1" },
+  { lang: "en", nombre: "6 Minute English", de: "BBC", que: "Un tema y seis palabras.", url: "https://www.bbc.co.uk/learningenglish/features/6-minute-english", desde: "B2" },
+  { lang: "en", nombre: "Dr Geoff Lindsey", de: "YouTube", que: "Pronunciación británica contada por un fonetista.", url: "https://www.youtube.com/@DrGeoffLindsey/videos", desde: "B2" },
+  { lang: "en", nombre: "Kermode & Mayo's Take", de: "YouTube", que: "Crítica de cine de la semana.", url: "https://www.youtube.com/@kermodeandmayostake/videos", desde: "C1" },
+];

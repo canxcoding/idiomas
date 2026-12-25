@@ -1,0 +1,21 @@
+{
+ "id": "./",
+ "name": "canx.idiomas",
+ "short_name": "idiomas",
+ "description": "Francés e inglés, una luz por frase.",
+ "lang": "es",
+ "start_url": "./#/hoy",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#060912",
+ "theme_color": "#060912",
+ "icons": [
+  {"src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "iconos/icono-lleno-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ],
+ "shortcuts": [
+  {"name": "Hablar", "url": "./#/hablar"},
+  {"name": "Viaje", "url": "./#/viaje"}
+ ]
+}
