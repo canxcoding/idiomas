@@ -12,7 +12,7 @@ export default [
   como: "El aire sale por la nariz y la **n no se pronuncia**. *An*: boca abierta. *On*: labios redondos, casi cerrados. *In*: sonrisa.",
   trampa: "No cierres la lengua contra el paladar. *Bon* no acaba en n: acaba en la nariz.",
   frases: ["Mon cousin mange du pain. | on, in, an, in", "On prend le train demain matin. | on, an, in, in, in", "C'est un bon restaurant. | un, on, an", "Cent cinquante enfants. | an, in-an, an-an"],
-  pares: ["C'est le vent. / C'est le vin.", "Il est long. / Il est lent.", "Quel pain ! / Quel pont !", "Un bon bain. / Un bon banc."] },
+  pares: ["Il est blond. / Il est blanc.", "Il est très long. / Il est très lent.", "Quel pain ! / Quel pont !", "C'est un bon bain. / C'est un bon banc."] },
 { id: "s-r", lang: "fr", nombre: "La r", simbolo: "/ʁ/",
   como: "Nace donde la «j», pero mucho más floja y con voz. Haz gárgaras sin agua, muy suave. La punta de la lengua se queda quieta abajo.",
   trampa: "Si la lengua vibra delante, suena a español o a italiano. Si raspa mucho, a jota.",

@@ -3,7 +3,7 @@
 // Las voces: no cambian nunca, así que se guardan la primera vez que suenan y salen de ahí.
 
 const COPIA = "canx-idiomas-1";
-const VOCES = "canx-idiomas-voces";
+const VOCES = "canx-idiomas-voces"; // si rehaces una voz que ya existía, cambia este nombre: si no, el móvil seguirá con la vieja
 
 const ARCHIVOS = [
   "./", "index.html", "manifest.webmanifest", "css/base.css", "css/pantallas.css", "css/sesion.css",
